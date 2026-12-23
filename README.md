@@ -6,6 +6,14 @@ I enjoy building practical software projects that combine **artificial intellige
 
 My current focus is on developing real-world projects, strengthening my software engineering skills, and exploring the integration of AI with physical systems.
 
+### 🌐 Personal Portfolio
+
+Explore my engineering projects, AI applications, software development work, and professional journey.
+
+**Official Website:** [eng.bashar-alzuraiqi.com](https://eng.bashar-alzuraiqi.com)
+
+Available in English, Arabic, and Turkish.
+
 ---
 
 ## 🚀 What I'm Working On
